@@ -1,4 +1,4 @@
-# Army — the Chaos-Engineering Pen (στρατός)
+# Army — the chaos-engineering pen (στρατός)
 
 > *"Chaos is the score upon which reality is written." — Henry Miller*
 

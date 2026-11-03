@@ -1,0 +1,10 @@
+{
+  "name": "army",
+  "private": true,
+  "type": "module",
+  "description": "Aristotle's chaos-engineering pen — the estate's Simian Army",
+  "scripts": {
+    "readme": "bun run /home/toxic/pens/toolkit/readme-gen.ts",
+    "test": "bun test"
+  }
+}

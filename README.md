@@ -2,15 +2,15 @@
 
 > *"Chaos is the score upon which reality is written." — Henry Miller*
 
-The estate's own **Simian Army** — a family of deliberate failure-injection
-tools that break the estate on purpose so its services learn to survive.
+The Pens's own **Simian Army** — a family of deliberate failure-injection
+tools that break the Pens on purpose so its services learn to survive.
 Born from a Todo on 2026-11-02: *"find Netflix and other chaos engineering,
 vendor it as Bun libs in the barn pen you name it."* The answer became a
 **whole pen** — because chaos engineering isn't a single tool, it's an army.
 
 ## The Theme
 
-Every pen in the estate is themed and every product inside carries the theme:
+Every pen in the Pens is themed and every product inside carries the theme:
 
 | Pen | Theme | Product names |
 |---|---|---|
@@ -26,7 +26,7 @@ Bun-first, peer standalone checkouts, kitchen-sink gitignore, docs-driven.
 
 | Product | Monkey | Failure mode | Deliberate question it answers |
 |---|---|---|---|
-| `simian` | **Chaos Monkey** | random target termination w/ blast radius | "can the estate lose any ONE daemon and recover?" |
+| `simian` | **Chaos Monkey** | random target termination w/ blast radius | "can the Pens lose any ONE daemon and recover?" |
 | `gorilla` | **Chaos Gorilla** | wholesale node/cell loss | "can the fleet survive losing a WHOLE box/cell?" |
 | `kong`  | **Chaos Kong** | region-wide outage (planned) | "can we lose a whole pen/region and not fall over?" |
 | `arena` | **the test harness** | runs a SUT through all of the above | "does the invariant hold under EVERY random draw?" |
@@ -43,7 +43,7 @@ upstream calls), **janitor-monkey** (stale-resource cleanup + attack surface),
 2. **Blast radius first, always.** Every primitive demands an explicit
    `blastRadius`/`scope`; an unmeasured blast radius is how chaos becomes
    downtime. `simian` *refuses* to run p>0.5 without a scope allowlist.
-3. **Run against the estate itself.** The estate's pitchfork daemons ARE the
+3. **Run against the Pens itself.** The Pens's pitchfork daemons ARE the
    production surface; their health endpoints are the steady-state probes.
 4. **Generative by default.** Deterministic seeds for CI (`SEED=20261102`),
    `SEED=$RANDOM` to explore. The `arena` reruns any failing trial's exact

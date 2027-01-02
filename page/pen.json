@@ -1,0 +1,14 @@
+{
+  "id": "army",
+  "name": "army",
+  "hex": "#4ade80",
+  "status": "active",
+  "summary": "Chaos-engineering pen: deliberate failure-injection tools for service resilience.",
+  "products": [
+    "arena",
+    "gorilla",
+    "simian"
+  ],
+  "agents": [],
+  "domains": []
+}
